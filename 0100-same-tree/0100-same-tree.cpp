@@ -9,11 +9,11 @@ public:
 
         if(p->val != q->val) return false;
  
-        bool leftAns = isSameTree(p->left, q->left);
-        if(!leftAns) return false;
+        bool left = isSameTree(p->left,q->left);
+        if(!left) return false;
 
-        bool rightAns = isSameTree(p->right, q->right);
-        if(!rightAns) return false;
+        bool right = isSameTree(p->right,q->right);
+        if(!right) return false;
 
         return true;
 
