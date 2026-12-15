@@ -145,6 +145,7 @@
 | [0022-generate-parentheses](https://github.com/tirthpathar/leetcode/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/tirthpathar/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/tirthpathar/leetcode/tree/master/0038-count-and-say) |
+| [0257-binary-tree-paths](https://github.com/tirthpathar/leetcode/tree/master/0257-binary-tree-paths) |
 | [0649-dota2-senate](https://github.com/tirthpathar/leetcode/tree/master/0649-dota2-senate) |
 | [0844-backspace-string-compare](https://github.com/tirthpathar/leetcode/tree/master/0844-backspace-string-compare) |
 ## Greedy
@@ -162,6 +163,7 @@
 | [0022-generate-parentheses](https://github.com/tirthpathar/leetcode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/tirthpathar/leetcode/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/tirthpathar/leetcode/tree/master/0078-subsets) |
+| [0257-binary-tree-paths](https://github.com/tirthpathar/leetcode/tree/master/0257-binary-tree-paths) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -206,6 +208,7 @@
 | [0110-balanced-binary-tree](https://github.com/tirthpathar/leetcode/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/tirthpathar/leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/tirthpathar/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/tirthpathar/leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/tirthpathar/leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
@@ -215,6 +218,7 @@
 | [0110-balanced-binary-tree](https://github.com/tirthpathar/leetcode/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/tirthpathar/leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/tirthpathar/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/tirthpathar/leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/tirthpathar/leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
@@ -224,6 +228,7 @@
 | [0110-balanced-binary-tree](https://github.com/tirthpathar/leetcode/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/tirthpathar/leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/tirthpathar/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/tirthpathar/leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/tirthpathar/leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
 |  |
